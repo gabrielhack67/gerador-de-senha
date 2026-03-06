@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Password Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="light">
+
+<button id="themeToggle" class="theme">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<img src="./assets/logo.png.png" class="logo">
+
+<div class="container">
+
+<h1>GERADOR DE SENHAS</h1>
+
+<div class="range-box">
+
+<label>Tamanho: <span id="valor">12</span></label>
+
+<input type="range" id="slider" min="6" max="30" value="12">
+
+</div>
+
+<button id="generate" class="generate">
+<i class="fa-solid fa-bolt"></i> Gerar senha
+</button>
+
+<div class="password-box">
+
+<input type="text" id="password" readonly>
+
+<button id="copy">
+
+<i class="fa-solid fa-copy"></i>
+
+</button>
+
+</div>
+
+<div class="security">
+
+<div id="bar"></div>
+
+</div>
+
+<p id="strength">Segurança: 0%</p>
+
+<h3>Histórico</h3>
+
+<ul id="history"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
